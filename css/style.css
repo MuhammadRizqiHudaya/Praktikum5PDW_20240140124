@@ -1,0 +1,92 @@
+/* Mengatur font dan background dasar */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Mengatur wadah agar konten berada di tengah */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #27ae60;
+    margin-bottom: 20px;
+}
+
+/* Styling utama untuk tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    vertical-align: top;
+}
+
+th {
+    background-color: #27ae60;
+    color: #ffffff;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* Styling khusus kolom foto */
+.kolom-foto {
+    width: 300px;
+    text-align: center;
+}
+
+.kolom-foto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Styling khusus kolom deskripsi */
+.kolom-deskripsi h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.kolom-deskripsi p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Styling untuk blok sumber data */
+.sumber {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #ccc;
+    font-size: 13px;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.sumber p {
+    margin: 5px 0;
+}
+
+.sumber a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.sumber a:hover {
+    text-decoration: underline;
+}
